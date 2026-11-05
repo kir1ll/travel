@@ -12,4 +12,5 @@
 - Conversation import covers the supplied expense-skill discussion; no raw transcript or unrelated main memory was copied.
 - No live first-session agent test or real expense-file conversion has been run. Local configuration/discovery/index checks do not claim a live agent turn.
 - Local git only; no remote mirror or push.
-- Original personal-library entry will be removed after the local copy is committed and verified; the project skill becomes canonical.
+- Original personal-library entry was removed through Skill Workshop after local commit `21ae626`; the project skill is canonical. Existing sessions may retain the old pinned revision; new sessions use the workspace skill.
+- Agent-scoped CLI recall returned the imported rounding/subtotal contract and the fullwidth-dollar preference without stale/disabled warnings.
