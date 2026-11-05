@@ -22,3 +22,11 @@
 - Section totals: tickets ＄5287; accommodation ＄3670; daily ＄3163; budget ＄1392 (including other shopping ＄410); debt ＄141. Sum excluding the separate debt section: ＄13512.
 - The Strokes parenthetical describes an expected 230e refund, not a received refund or additional expense. Counted the full 420e as ＄471 and did not deduct the prospective refund. This is document-specific treatment, not a new standing preference.
 - Verification passed: every line's Decimal result independently matched exact-rational arithmetic; displayed values reconcile to section totals; stripping generated annotations/totals restores source bytes; a simulated second pass makes no duplicate annotations or totals; saved output was read back. This supersedes the initial setup note that no real expense-file conversion had been run. No booking, payment, external message, or publication performed.
+
+## [2026-11-05] Revised expense note verified
+
+- Preserved the second inbound attachment as `expenses/Spain - Morocco - Italy budget-2.md` (SHA-256 `306cd9aa3c2cb3b8af277fc732d1c0a650cb1d485ca2e71dc08bff5951c9e6a2`); generated sibling `Spain - Morocco - Italy budget-2-usd.md`. The first revision and both inbound attachments remain unchanged.
+- The new note adds 229e to the 20.10 daily line and appends a literal `a` to the cash description `Мароккоa`; the cash amount remains original USD 200. Preserved both textual changes exactly.
+- Converted and verified all 38 expense lines using the same supplied rates and rounding. The full 20.10 expression rounds once to ＄267; daily total is ＄3419. Other section totals are unchanged; combined total excluding the separate ＄141 debt section is ＄13768.
+- Direct EUR spending is €6354: tickets €783, accommodation €2092, daily €2518, budget €961. Verified the original-currency sum independently. The prospective 230e refund is neither additional spending nor a received refund; it remains undeducted.
+- Passed independent exact-rational arithmetic checks, subtotal reconciliation, source-byte reconstruction, prior-revision preservation, output readback, and second-pass idempotence.
