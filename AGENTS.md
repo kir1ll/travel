@@ -22,12 +22,12 @@ Record decisions and findings in `.agents/context/`, working pointers in `memory
   has no browser and no page-fetching tools.
 - Connectors (read only): none. Reading, searching and summarising are allowed.
   Any outward write (send, draft, create, share, push) is not available in this phase.
-- Open web: this agent has none. When a task needs the open web, ask the `research`
-  agent through `sessions_send` (available from a later step); never paste fetched text
-  you cannot attribute.
+- Web: search only, with no page fetching. When a task needs a page's full text, ask
+  the `research` agent through `sessions_send` (available from a later step); never
+  paste web text you cannot attribute.
 - Search queries: a query may name the public company or person being researched, but
   never anything from a private source — client or deal names, email or CRM content,
   meeting transcripts, internal hostnames, or the fact that someone is a client.
 - Secrets: establish presence, never value. Never print, quote or copy a credential.
-- In Claude sessions there is no shell. Say so, do the work with file and web tools, or
-  suggest a Codex session for scripts; never retry a refused command.
+- In Claude sessions there is no shell. Say so, do the work with file and search tools,
+  or suggest a Codex session for scripts; never retry a refused command.
