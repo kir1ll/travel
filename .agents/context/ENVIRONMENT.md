@@ -30,3 +30,17 @@
 - Converted and verified all 38 expense lines using the same supplied rates and rounding. The full 20.10 expression rounds once to ＄267; daily total is ＄3419. Other section totals are unchanged; combined total excluding the separate ＄141 debt section is ＄13768.
 - Direct EUR spending is €6354: tickets €783, accommodation €2092, daily €2518, budget €961. Verified the original-currency sum independently. The prospective 230e refund is neither additional spending nor a received refund; it remains undeducted.
 - Passed independent exact-rational arithmetic checks, subtotal reconciliation, source-byte reconstruction, prior-revision preservation, output readback, and second-pass idempotence.
+
+## [2026-12-03] Security maintenance: Codex sandbox and temp path repaired
+
+Kirill requested the Kotok sandbox fix and checking every other agent. Security
+reproduced Travel's missing openclaw-sandbox:trixie-slim error, then built the exact
+selected 12.1 image (7f1518b73e46) for all five business agents; old image retained.
+Travel's first post-build Codex command exposed a stale .openclaw directory owner
+(hostUID/GID100000, mode0755). Verified rootless namespace mapping and repaired ONLY
+that directory's owner to Kirill1000:1000, retaining0755; created tmp0700. No sudo,
+recursive changes, config/policy edits or .git/.codex writes.
+Fresh Travel Codex retest returned PASS: UID1000,/workspace,Python3.13.5,RWworkspace,
+RO.git/.codex. Independent host checks also verify ROroot/networknone/droppedcaps.
+Full evidence/limits: /home/kir1ll/projects/security/reviews/kotok-codex-2026-12-03/REPAIR.md.
+No business operations or git changes; this note remains for owner/main review.
